@@ -1,4 +1,5 @@
 {
+  "$schema": "https://config.yagsl.com/schemas/module.json",
   "location": {
     "front": -8.5,
     "left": -10.75
@@ -7,21 +8,22 @@
   "drive": {
     "type": "sparkmax_neo",
     "id": 8,
-    "canbus": null
+    "canbus": ""
   },
   "angle": {
-    "type": "sparkmax_neo",
+    "type": "sparkmax_neo550",
     "id": 7,
-    "canbus": null
+    "canbus": ""
   },
-  "encoder": {
-    "type": "attached",
+  "absoluteEncoder": {
+    "type": "andymarkhexbore_can",
     "id": 0,
-    "canbus": null
+    "channel": 0,
+    "canbus": ""
   },
-  "inverted": {
+   "inverted": {
     "drive": false,
     "angle": false
   },
-  "absoluteEncoderInverted": true
+  "absoluteEncoderInverted": false
 }

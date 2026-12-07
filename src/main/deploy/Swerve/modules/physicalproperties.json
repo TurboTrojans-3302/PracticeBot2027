@@ -1,22 +1,12 @@
 {
-  "optimalVoltage": 12,
-  "robotMass": 110.2311,
-  "wheelGripCoefficientOfFriction": 1.19,
-  "currentLimit": {
-    "drive": 40,
-    "angle": 20
-  },
-  "conversionFactors": {
+  "$schema": "https://config.yagsl.com/schemas/physicalproperties.json",
+  "gearing": {
     "angle": {
-      "gearRatio": 46.42
+      "gearRatio": 46.423645320197046
     },
-    "drive": {
-      "gearRatio": 4.71,
+        "drive": {
+      "gearRatio": 4.714285714285714,
       "diameter": 3
     }
-  },
-  "rampRate": {
-    "drive": 0.25,
-    "angle": 0.25
   }
 }
